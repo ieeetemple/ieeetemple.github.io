@@ -20,18 +20,6 @@ Temple IEEE brings together several student chapters and affinity groups:
 
 Each chapter has its own focus and programming while remaining part of the Temple IEEE community.
 
-## Explore Temple IEEE
-
-- [Home](index.html)
-- [Board](pages/ieee/board.html)
-- [Events and workshops](pages/ieee/events.html)
-- [Past events](pages/ieee/past-events.html)
-- [Chapters](pages/ieee/chapters.html)
-- [EMBS](pages/chapters/embs/)
-- [PES](pages/chapters/pes/)
-- [WIE](pages/chapters/wie/)
-- [HKN](pages/chapters/hkn/)
-
 ## Stay connected
 
 Follow Temple IEEE on [LinkedIn](https://www.linkedin.com/in/ieee-temple/) and [Instagram](https://www.instagram.com/temple_ieee/), or join the Temple IEEE Microsoft Teams channel through the website.
