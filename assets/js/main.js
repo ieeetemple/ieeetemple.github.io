@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', async function() {
     initSiteFooter();
     initNavigation();
     initPillNavigation();
+    initBoardDirectory();
     initDropdowns();
     initSlingControls();
     await initUpcomingEvents();
@@ -146,7 +147,7 @@ async function initSiteFooter() {
     footer.setAttribute('aria-busy', 'true');
 
     try {
-        const response = await fetch('/assets/data/footer.json');
+        const response = await fetch('/assets/data/footer.json?v=2');
         if (!response.ok) throw new Error('Unable to load footer (' + response.status + ')');
 
         const data = await response.json();
@@ -155,7 +156,9 @@ async function initSiteFooter() {
         }
 
         const primaryText = document.createElement('p');
-        primaryText.textContent = data.primaryText;
+        const chapter = document.body.dataset.chapterTheme;
+        const name = data.chapters?.[chapter] || data.primaryText;
+        primaryText.textContent = data.year ? `${data.year} ${name}` : name;
 
         const creditText = document.createElement('p');
         creditText.className = 'credit';
@@ -226,19 +229,24 @@ function initPillNavigation() {
     const navLinks = nav?.querySelector('.nav-links');
     if (!nav || !logo || !navLinks) return;
 
+    const chapter = logo.dataset.chapter;
+    if (chapter) initChapterHeader(nav, navLinks, chapter);
+
     nav.classList.add('pill-nav-shell');
     navLinks.classList.add('pill-nav-list');
     logo.classList.add('pill-nav-logo');
 
-    const icon = document.createElement('img');
-    icon.src = '/favicon.png';
-    icon.alt = '';
-    icon.draggable = false;
+    if (!chapter) {
+        const icon = document.createElement('img');
+        icon.src = '/assets/images/logos/ieee.png';
+        icon.alt = '';
+        icon.draggable = false;
 
-    const mark = document.createElement('span');
-    mark.className = 'pill-nav-mark';
-    mark.appendChild(icon);
-    logo.replaceChildren(mark);
+        const mark = document.createElement('span');
+        mark.className = 'pill-nav-mark';
+        mark.appendChild(icon);
+        logo.replaceChildren(mark);
+    }
 
     navLinks.querySelectorAll(':scope > li > a').forEach(function(link) {
         const labelNode = Array.from(link.childNodes).find(function(node) {
@@ -265,6 +273,122 @@ function initPillNavigation() {
 
     requestAnimationFrame(function() {
         nav.classList.add('pill-nav-ready');
+    });
+}
+
+function initChapterHeader(nav, links, chapter) {
+    const chapters = [
+        ['wie', 'Women in Engineering', 'wie.jpg'],
+        ['pes', 'Power & Energy Society', 'pes.jpg'],
+        ['embs', 'Engineering in Medicine & Biology Society', 'embs.jpg'],
+        ['hkn', 'Eta Kappa Nu', 'hkn.png']
+    ];
+    const switcher = document.createElement('details');
+    switcher.className = 'chapter-switcher';
+    switcher.innerHTML = '<summary>Chapters</summary><ul aria-label="Other chapters">' +
+        chapters.filter(([id]) => id !== chapter).map(([id, name, image]) =>
+            `<li><a href="../${id}/index.html" data-chapter-palette="${id}">
+                <img src="../../../assets/images/logos/${image}" width="36" height="36" alt="">
+                <span><strong>${id.toUpperCase()}</strong>${name}</span>
+            </a></li>`
+        ).join('') + '</ul>';
+    links.querySelector('[data-chapter-switcher]').replaceWith(switcher);
+
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'chapter-menu-toggle';
+    toggle.textContent = chapter.toUpperCase() + ' menu';
+    links.id = 'chapter-links';
+    toggle.setAttribute('aria-controls', links.id);
+    toggle.setAttribute('aria-expanded', 'false');
+    links.before(toggle);
+
+    function setOpen(open) {
+        toggle.setAttribute('aria-expanded', String(open));
+        if (!open) switcher.open = false;
+    }
+
+    toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+    nav.addEventListener('keydown', event => {
+        if (event.key !== 'Escape') return;
+        if (switcher.open) {
+            switcher.open = false;
+            switcher.querySelector('summary').focus();
+        } else if (toggle.getAttribute('aria-expanded') === 'true') {
+            setOpen(false);
+            toggle.focus();
+        }
+    });
+    document.addEventListener('click', event => {
+        if (!switcher.contains(event.target)) switcher.open = false;
+        if (!nav.contains(event.target)) setOpen(false);
+    });
+    switcher.addEventListener('focusout', event => {
+        if (!switcher.contains(event.relatedTarget)) switcher.open = false;
+    });
+    nav.addEventListener('focusout', event => {
+        if (!nav.contains(event.relatedTarget)) setOpen(false);
+    });
+}
+
+// Each board page keeps its own semesters in descending order.
+// The visible roster is current. Earlier entries are upcoming, later ones are past.
+function initBoardDirectory() {
+    const directory = document.querySelector('.board-directory');
+    if (!directory) return;
+
+    const rosters = Array.from(directory.querySelectorAll('[data-board-term]'));
+    const current = rosters.findIndex(roster => !roster.hidden);
+    if (current < 0) return;
+
+    const picker = document.createElement('details');
+    picker.className = 'board-picker';
+    picker.innerHTML = `
+        <summary><span class="board-term"></span><span class="board-status"></span></summary>
+        <div class="board-options" role="group" aria-label="Choose a semester"></div>`;
+    const trigger = picker.querySelector('summary');
+    const options = picker.querySelector('.board-options');
+    const buttons = rosters.map((roster, index) => {
+        const term = roster.dataset.boardTerm;
+        const status = index === current ? 'Current' : index < current ? 'Upcoming' : 'Past E-Board';
+        roster.setAttribute('aria-label', term + ' executive board');
+        const button = document.createElement('button');
+        button.type = 'button';
+        const label = document.createElement('span');
+        label.textContent = status;
+        button.append(term, label);
+        button.addEventListener('click', () => {
+            selectSemester(index);
+            picker.open = false;
+            trigger.focus({ preventScroll: true });
+        });
+        options.append(button);
+        return button;
+    });
+
+    function selectSemester(index) {
+        const term = rosters[index].dataset.boardTerm;
+        rosters.forEach((roster, i) => {
+            roster.hidden = i !== index;
+            buttons[i].setAttribute('aria-pressed', String(i === index));
+        });
+        picker.querySelector('.board-term').textContent = term;
+        picker.querySelector('.board-status').textContent = buttons[index].lastElementChild.textContent;
+    }
+
+    selectSemester(current);
+    directory.querySelector('.section-header').append(picker);
+    picker.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && picker.open) {
+            picker.open = false;
+            trigger.focus();
+        }
+    });
+    picker.addEventListener('focusout', event => {
+        if (!picker.contains(event.relatedTarget)) picker.open = false;
+    });
+    document.addEventListener('click', event => {
+        if (!picker.contains(event.target)) picker.open = false;
     });
 }
 

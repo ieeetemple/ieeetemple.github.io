@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Temple IEEE Past Events - Browse through highlights and recaps from all our previous workshops, hackathons, speaker events, and networking sessions.">
+    <title>Past Events | Temple IEEE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=chillax@300,400,500,600,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/styles.css?v=ieee-10">
+    <link rel="icon" type="image/png" href="../../favicon.png">
+</head>
+<body class="site-theme" style="background: var(--cream);">
+    <nav>
+        <a href="../../index.html" class="logo">Temple <span>IEEE</span></a>
+        <ul class="nav-links">
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="board.html">E-Board</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="chapters.html">Chapters</a></li>
+        </ul>
+        <button class="mobile-toggle" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+
+    <!-- commenting, for later implementation
+    <section class="blog-hero">
+        <div class="blog-hero-content">
+            <div class="blog-meta">
+                <span><i class="fas fa-archive"></i> Event Archive</span>
+            </div>
+            <h1 class="blog-title">Past Events</h1>
+            <p class="blog-subtitle">Browse through highlights and recaps from all our previous workshops, hackathons, speaker events, and networking sessions.</p>
+        </div>
+    </section> -->
+
+    <section class="past-events-section" style="padding-top: 5rem;">
+        <!-- Filter by Year -->
+        <div style="max-width: 1400px; margin: 0 auto 2rem;">
+            <div class="filter-header" style="border-bottom-color: var(--light-gray);">
+                <h2 style="color: var(--charcoal);"><i class="fas fa-filter"></i> Filter Events</h2>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all" style="border-color: var(--light-gray); color: var(--warm-gray);">All Years</button>
+                    <button class="filter-tab" data-filter="2026" style="border-color: var(--light-gray); color: var(--warm-gray);">2026</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="past-events-grid">
+
+            <!-- Fall 2026 Events recovered from the Git event-update history -->
+            <article class="past-event-card" data-type="2026">
+                <div class="past-event-image past-event-image--poster">
+                    <img src="../../assets/images/events/ieee/f26/flyers/bake_sale.png" alt="Temple IEEE Bake Sale flyer with illustrated baked goods">
+                    <span class="past-event-date-badge">Nov 2026</span>
+                    <span class="past-event-type-badge">Fundraiser</span>
+                </div>
+                <div class="past-event-content">
+                    <h3>IEEE Bake Sale</h3>
+                    <p>Temple IEEE offered homemade baked goods and sweet treats while raising funds to support the student branch.</p>
+                    <div class="past-event-stats">
+                        <span class="past-event-stat"><i class="fas fa-clock"></i> Nov. 5 · 10:00 AM–4:00 PM</span>
+                        <span class="past-event-stat"><i class="fas fa-map-marker-alt"></i> Engineering Building, Lobby</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="past-event-card" data-type="2026">
+                <div class="past-event-image past-event-image--poster">
+                    <img src="../../assets/images/events/ieee/f26/2026-10-30-pumpkin-carving/pumpkin_carving.jpg" alt="Temple IEEE Pumpkin Carving Event" style="object-fit: fill;">
+                    <span class="past-event-date-badge">Oct 2026</span>
+                    <span class="past-event-type-badge">Workshop</span>
+                </div>
+                <div class="past-event-content">
+                    <h3>Pumpkin Carving Event</h3>
+                    <p>Students designed Halloween pumpkins and illuminated them using PCBs they soldered themselves.</p>
+                    <div class="past-event-stats">
+                        <span class="past-event-stat"><i class="fas fa-clock"></i> Oct. 30 · 5:00–7:00 PM</span>
+                        <span class="past-event-stat"><i class="fas fa-map-marker-alt"></i> Engineering 201A</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="past-event-card" data-type="2026">
+                <div class="past-event-image past-event-image--poster">
+                    <img src="../../assets/images/events/ieee/f26/2026-10-20-career-advancement/cover.png" alt="Career Advancement Workshop flyer">
+                    <span class="past-event-date-badge">Oct 2026</span>
+                    <span class="past-event-type-badge">Career</span>
+                </div>
+                <div class="past-event-content">
+                    <h3>Career Advancement Workshop</h3>
+                    <p>Temple IEEE joined Drexel for a workshop focused on career development, professional growth, and advancement opportunities.</p>
+                    <div class="past-event-stats">
+                        <span class="past-event-stat"><i class="fas fa-clock"></i> Oct. 20 · 6:00–8:00 PM</span>
+                        <span class="past-event-stat"><i class="fas fa-map-marker-alt"></i> Drexel Bossone Auditorium</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="past-event-card" data-type="2026">
+                <div class="past-event-image past-event-image--poster">
+                    <img src="../../assets/images/events/ieee/f26/2026-10-13-study-night/cover.png" alt="Temple IEEE Study Night flyer">
+                    <span class="past-event-date-badge">Oct 2026</span>
+                    <span class="past-event-type-badge">Academic</span>
+                </div>
+                <div class="past-event-content">
+                    <h3>Study Night</h3>
+                    <p>Students gathered for an evening of focused studying, peer support, and collaboration.</p>
+                    <div class="past-event-stats">
+                        <span class="past-event-stat"><i class="fas fa-clock"></i> Oct. 13 · 5:00–8:00 PM</span>
+                        <span class="past-event-stat"><i class="fas fa-map-marker-alt"></i> Engineering 102A</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="past-event-card" data-type="2026">
+                <div class="past-event-image">
+                    <img src="../../assets/images/events/ieee/f26/2026-10-06-ieee-day-potluck/cover.png" alt="Temple IEEE members at the 2026 IEEE Day Potluck">
+                    <span class="past-event-date-badge">Oct 2026</span>
+                    <span class="past-event-type-badge">Social</span>
+                </div>
+                <div class="past-event-content">
+                    <h3>IEEE Day Potluck</h3>
+                    <p>The Temple IEEE community celebrated IEEE Day with food, conversation, and community building.</p>
+                    <div class="past-event-stats">
+                        <span class="past-event-stat"><i class="fas fa-clock"></i> Oct. 6 · 5:00–8:00 PM</span>
+                        <span class="past-event-stat"><i class="fas fa-map-marker-alt"></i> Engineering 102A</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="past-event-card" data-type="2026">
+                <div class="past-event-image">
+                    <img src="../../assets/images/events/ieee/f26/2026-09-30-lockheed-martin-info-session/cover.png" alt="Students attending the Lockheed Martin Info Session">
+                    <span class="past-event-date-badge">Sep 2026</span>
+                    <span class="past-event-type-badge">Career</span>
+                </div>
+                <div class="past-event-content">
+                    <h3>Lockheed Martin Info Session</h3>
+                    <p>Students learned about career opportunities, company culture, and pathways into the engineering industry.</p>
+                    <div class="past-event-stats">
+                        <span class="past-event-stat"><i class="fas fa-clock"></i> Sep. 30 · 5:00–6:00 PM</span>
+                        <span class="past-event-stat"><i class="fas fa-map-marker-alt"></i> Engineering 102A</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="past-event-card" data-type="2026">
+                <div class="past-event-image">
+                    <img src="../../assets/images/events/ieee/f26/2026-09-22-soldering-workshop-with-nsbe/cover.jpeg" alt="Students participating in the Soldering Workshop with NSBE">
+                    <span class="past-event-date-badge">Sep 2026</span>
+                    <span class="past-event-type-badge">Workshop</span>
+                </div>
+                <div class="past-event-content">
+                    <h3>Soldering Workshop with NSBE</h3>
+                    <p>Temple IEEE and NSBE led a hands-on introduction to soldering fundamentals.</p>
+                    <div class="past-event-stats">
+                        <span class="past-event-stat"><i class="fas fa-clock"></i> Sep. 22 · 6:30–8:00 PM</span>
+                        <span class="past-event-stat"><i class="fas fa-map-marker-alt"></i> Engineering 201A</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="past-event-card" data-type="2026">
+                <div class="past-event-image">
+                    <img src="../../assets/images/events/ieee/f26/2026-09-15-resume-workshop/cover.jpg" alt="Students participating in the Resume Workshop">
+                    <span class="past-event-date-badge">Sep 2026</span>
+                    <span class="past-event-type-badge">Career</span>
+                </div>
+                <div class="past-event-content">
+                    <h3>Resume Workshop</h3>
+                    <p>Students learned how to build stronger resumes and received practical, personalized advice.</p>
+                    <div class="past-event-stats">
+                        <span class="past-event-stat"><i class="fas fa-clock"></i> Sep. 15 · 5:00–6:00 PM</span>
+                        <span class="past-event-stat"><i class="fas fa-map-marker-alt"></i> Engineering 102</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="past-event-card" data-type="2026">
+                <div class="past-event-image">
+                    <img src="../../assets/images/events/ieee/f26/2026-09-08-general-body-meeting/cover.png" alt="Temple IEEE members after the Fall 2026 General Body Meeting">
+                    <span class="past-event-date-badge">Sep 2026</span>
+                    <span class="past-event-type-badge">GBM</span>
+                </div>
+                <div class="past-event-content">
+                    <h3>Fall 2026 General Body Meeting</h3>
+                    <p>Temple IEEE introduced its community, chapters, semester plans, and ways for students to get involved.</p>
+                    <div class="past-event-stats">
+                        <span class="past-event-stat"><i class="fas fa-clock"></i> Sep. 8 · 5:00–6:00 PM</span>
+                        <span class="past-event-stat"><i class="fas fa-map-marker-alt"></i> Engineering 102</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="events.html" class="btn btn-primary">
+                <i class="fas fa-arrow-left"></i>
+                Back to Events
+            </a>
+        </div>
+    </section>
+
+    <footer data-site-footer aria-label="Site footer"></footer>
+
+    <script src="../../assets/js/main.js?v=ieee-8"></script>
+    <script>
+        // Additional filtering for past events page
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterTabs = document.querySelectorAll('.filter-tab');
+            const eventCards = document.querySelectorAll('.past-event-card');
+
+            filterTabs.forEach(function(tab) {
+                tab.addEventListener('click', function() {
+                    filterTabs.forEach(function(t) {
+                        t.classList.remove('active');
+                        t.style.background = 'transparent';
+                        t.style.color = 'var(--warm-gray)';
+                    });
+                    this.classList.add('active');
+                    this.style.background = 'var(--temple-cherry)';
+                    this.style.borderColor = 'var(--temple-cherry)';
+                    this.style.color = 'white';
+
+                    const filter = this.dataset.filter;
+
+                    eventCards.forEach(function(card) {
+                        const cardYear = card.dataset.type;
+                        if (filter === 'all' || cardYear === filter) {
+                            card.style.display = '';
+                            card.style.opacity = '0';
+                            card.style.transform = 'translateY(20px)';
+                            setTimeout(function() {
+                                card.style.opacity = '1';
+                                card.style.transform = 'translateY(0)';
+                            }, 50);
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Set initial active state
+            const activeTab = document.querySelector('.filter-tab.active');
+            if (activeTab) {
+                activeTab.style.background = 'var(--temple-cherry)';
+                activeTab.style.borderColor = 'var(--temple-cherry)';
+                activeTab.style.color = 'white';
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="gold" x2=".8" y2=".45">
+      <stop stop-color="#90601d"/>
+      <stop offset=".22" stop-color="#ffd477"/>
+      <stop offset=".42" stop-color="#fff1bf"/>
+      <stop offset=".68" stop-color="#b88739"/>
+      <stop offset=".91" stop-color="#ffe29b"/>
+      <stop offset="1" stop-color="#966422"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(31 60 60)" stroke-linejoin="round">
+    <g stroke="#49301b" stroke-width="1.5" fill="url(#gold)">
+      <path fill-rule="evenodd" d="M60 1a14 14 0 1 0 .01 0M60 7a8 8 0 1 1-.01 0"/>
+      <path d="M56 21h8v21h-8zm0 57h8v39h-8z"/>
+      <rect x="54" y="22" width="12" height="7" rx="2"/>
+      <rect x="54" y="85" width="12" height="12" rx="1"/>
+      <path d="M60 28 111 59 60 90 9 59Z"/>
+    </g>
+    <path d="M60 28 111 59 60 90 9 59Z" fill="url(#gold)" stroke="#201711" stroke-width="3"/>
+    <path d="M60 34 101 59 60 84 19 59Z" fill="none" stroke="#201711" stroke-width="2"/>
+    <path d="M31 59h8v-4l10-6h5v-4h12v4h5l10 6v4h8-8v4l-10 6h-5v4H54v-4h-5l-10-6v-4Z" fill="#221914"/>
+    <ellipse cx="60" cy="59" rx="17" ry="12" fill="#1c1510" stroke="url(#gold)" stroke-width="2"/>
+    <path stroke="#ffdc95" fill="none" stroke-width="1.6" d="M50 54v10m6-10v10m-6-5h6m3-5v10m5-10-5 5 5 5m3 0V54l5 10V54"/>
+    <path stroke="#fff5ca" fill="none" stroke-width="1.7" d="M49 14q1-9 11-10M16 58l43-26m-1 67v15"/>
+  </g>
+</svg>

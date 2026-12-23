@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="92" cy="29" r="17" fill="#fbc848"/>
+  <path fill="#d7ece6" stroke="#176040" stroke-width="3" d="M57 53h6l4 57H53Z"/>
+  <g stroke="#176040" stroke-width="3" stroke-linejoin="round" fill="#fcfffc">
+    <path id="blade" d="m58 52-6-16L58 5q2-4 4 0l3 31-3 16Z"/>
+    <use href="#blade" transform="rotate(120 60 54)"/>
+    <use href="#blade" transform="rotate(240 60 54)"/>
+    <circle cx="60" cy="54" r="8" fill="#a6dc60"/>
+  </g>
+  <path d="M15 104q38-21 90 0-47 26-90 0" fill="#85bd39"/>
+  <path d="M15 104q26-6 51 2 12 4 24 4-40 14-75-6" fill="#237b45"/>
+</svg>

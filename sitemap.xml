@@ -4,21 +4,66 @@
     <loc>https://ieeetemple.github.io/</loc>
   </url>
   <url>
-    <loc>https://ieeetemple.github.io/pages/board.html</loc>
+    <loc>https://ieeetemple.github.io/pages/ieee/board.html</loc>
   </url>
   <url>
-    <loc>https://ieeetemple.github.io/pages/events.html</loc>
+    <loc>https://ieeetemple.github.io/pages/ieee/events.html</loc>
   </url>
   <url>
-    <loc>https://ieeetemple.github.io/pages/past-events.html</loc>
+    <loc>https://ieeetemple.github.io/pages/ieee/past-events.html</loc>
   </url>
   <url>
-    <loc>https://ieeetemple.github.io/pages/embs.html</loc>
+    <loc>https://ieeetemple.github.io/pages/ieee/chapters.html</loc>
   </url>
   <url>
-    <loc>https://ieeetemple.github.io/pages/pes.html</loc>
+    <loc>https://ieeetemple.github.io/pages/chapters/embs/</loc>
   </url>
   <url>
-    <loc>https://ieeetemple.github.io/pages/wie.html</loc>
+    <loc>https://ieeetemple.github.io/pages/chapters/embs/board.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/embs/events.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/embs/past-events.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/pes/</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/pes/board.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/pes/events.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/pes/past-events.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/wie/</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/wie/board.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/wie/events.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/wie/past-events.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/hkn/</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/hkn/history.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/hkn/membership.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/hkn/board.html</loc>
+  </url>
+  <url>
+    <loc>https://ieeetemple.github.io/pages/chapters/hkn/initiations.html</loc>
   </url>
 </urlset>

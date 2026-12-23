@@ -1,4 +1,11 @@
 {
-  "primaryText": "2026 Temple University IEEE Student Branch",
-  "creditText": "Made by IEEE E-Board."
+  "year": 2026,
+  "primaryText": "Temple University IEEE Student Branch",
+  "chapters": {
+    "hkn": "IEEE-Eta Kappa Nu · Iota\u00a0Sigma\u00a0Chapter · Temple University",
+    "wie": "IEEE Women in Engineering · Temple University",
+    "pes": "IEEE Power & Energy Society · Temple University",
+    "embs": "IEEE Engineering in Medicine & Biology Society · Temple University"
+  },
+  "creditText": "Made by Temple IEEE E-Board"
 }

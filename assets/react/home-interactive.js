@@ -67252,7 +67252,7 @@ function Jj() {
         position: [0, 0, 20],
         gravity: [0, -40, 0],
         frontImage: "/favicon.png",
-        backImage: "/assets/images/events/FL-2026/FL26 Potluck.png",
+        backImage: "/assets/images/events/ieee/f26/flyers/potluck.png",
         frontImageFit: "contain",
         backImageFit: "contain",
         lanyardWidth: 1.6
@@ -67414,28 +67414,28 @@ function Yj({
 }
 const TG = {
   workshops: [
-    { src: "/assets/images/events/FL-2025/Soldering_FL_25.jpg", alt: "Temple IEEE soldering workshop" },
-    { src: "/assets/images/events/FL-2025/Breadboard_FL_25.jpg", alt: "Temple IEEE breadboard workshop" },
-    { src: "/assets/images/events/FL-2025/PCB_Celus_FL_25.jpg", alt: "Temple IEEE PCB workshop" },
-    { src: "/assets/images/events/SP-2026/ArduinoW_SP_2026.png", alt: "Temple IEEE Arduino workshop" },
-    { src: "/assets/images/events/SP-2026/ICE_SK_S_SP_26.png", alt: "Temple IEEE technical event" },
-    { src: "/assets/images/events/FL-2026/FL26 Soldering Workshop.png", alt: "Temple IEEE soldering workshop announcement" }
+    { src: "/assets/images/events/ieee/f25/photos/soldering.jpg", alt: "Temple IEEE soldering workshop" },
+    { src: "/assets/images/events/ieee/f25/photos/breadboard.jpg", alt: "Temple IEEE breadboard workshop" },
+    { src: "/assets/images/events/ieee/f25/photos/celus_pcb.jpg", alt: "Temple IEEE PCB workshop" },
+    { src: "/assets/images/events/ieee/s26/flyers/arduino_workshop.png", alt: "Temple IEEE Arduino workshop" },
+    { src: "/assets/images/events/ieee/s26/flyers/ice_skating.png", alt: "Temple IEEE technical event" },
+    { src: "/assets/images/events/ieee/f26/flyers/soldering_workshop.png", alt: "Temple IEEE soldering workshop announcement" }
   ],
   community: [
-    { src: "/assets/images/events/FL-2025/Potluck_FL_25.jpg", alt: "Temple IEEE student potluck" },
-    { src: "/assets/images/events/FL-2025/Potluck_1_FL_25.jpg", alt: "Temple IEEE members gathering" },
-    { src: "/assets/images/events/FL-2025/Mario_Kart_Social_FL_25.jpg", alt: "Temple IEEE social event" },
-    { src: "/assets/images/events/FL-2026/GBM_FL_2026.png", alt: "Temple IEEE general body meeting" },
-    { src: "/assets/images/events/SP-2026/GBM_SP_26.png", alt: "Temple IEEE student meeting" },
-    { src: "/assets/images/board-members/Board_Pic.jpg", alt: "Temple IEEE executive board" }
+    { src: "/assets/images/events/ieee/f25/photos/potluck.jpg", alt: "Temple IEEE student potluck" },
+    { src: "/assets/images/events/ieee/f25/photos/potluck_1.jpg", alt: "Temple IEEE members gathering" },
+    { src: "/assets/images/events/ieee/f25/photos/mario_kart_social.jpg", alt: "Temple IEEE social event" },
+    { src: "/assets/images/events/ieee/f26/flyers/general_body_meeting.png", alt: "Temple IEEE general body meeting" },
+    { src: "/assets/images/events/ieee/s26/flyers/general_body_meeting.png", alt: "Temple IEEE student meeting" },
+    { src: "/assets/images/eboard/ieee/group.jpg", alt: "Temple IEEE executive board" }
   ],
   career: [
-    { src: "/assets/images/home/spiral/career-lockheed-session.png", alt: "Lockheed Martin information session" },
-    { src: "/assets/images/home/spiral/career-award-group.png", alt: "Temple IEEE award group" },
-    { src: "/assets/images/events/FL-2025/Resume_FL_25.jpg", alt: "Temple IEEE resume workshop" },
-    { src: "/assets/images/events/FL-2025/Headshot_FL_25.jpg", alt: "Temple IEEE professional headshot event" },
-    { src: "/assets/images/events/FL-2026/FL26 Lockheed Martin v2.png", alt: "Temple IEEE industry event announcement" },
-    { src: "/assets/images/events/FL-2026/FL26 Resume Workshop Flyer v2.png", alt: "Temple IEEE resume workshop announcement" }
+    { src: "/assets/images/home/career-connections/career-lockheed-session.png", alt: "Lockheed Martin information session" },
+    { src: "/assets/images/home/about-collage/about-collage-right-01-top.png", alt: "Temple IEEE award group" },
+    { src: "/assets/images/events/ieee/f25/photos/resume.jpg", alt: "Temple IEEE resume workshop" },
+    { src: "/assets/images/events/ieee/f25/photos/headshots.jpg", alt: "Temple IEEE professional headshot event" },
+    { src: "/assets/images/events/ieee/f26/flyers/lockheed_martin.png", alt: "Temple IEEE industry event announcement" },
+    { src: "/assets/images/events/ieee/f26/flyers/resume_workshop.png", alt: "Temple IEEE resume workshop announcement" }
   ]
 }, Lj = [
   ...TG.workshops,
