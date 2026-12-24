@@ -1,6 +1,6 @@
 # Temple IEEE
 
-Temple IEEE is the IEEE Student Branch at Temple University. We’re a community of students who share an interest in engineering and technology. Together, we build projects, learn from one another, and explore careers.
+Temple IEEE is the student branch of the Institute of Electrical and Electronics Engineers (IEEE) at Temple University. We build projects, learn from one another, and explore careers in engineering and technology.
 
 ## What we do
 
