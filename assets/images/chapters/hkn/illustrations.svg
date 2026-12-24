@@ -34,6 +34,23 @@
       <path d="m60 65 11 8-11 8-11-8Z" fill="#ffd657" stroke="none"/>
     </g>
   </symbol>
+  <symbol id="bell" viewBox="0 0 120 120">
+    <g stroke="#764615" stroke-width="3.2" stroke-linejoin="round">
+      <circle cx="60" cy="15" r="9" fill="none" stroke-width="5"/>
+      <circle cx="60" cy="100" r="12" fill="#efaa25"/>
+      <path d="M17 89C39 66 14 25 60 25s21 41 43 64Z" fill="#ffcd45"/>
+      <path d="M68 28c25 12 4 40 20 59h12C83 68 100 34 68 28Z" fill="#e99a21" stroke="none"/>
+      <path d="M46 43c-10 10-4 22-10 34" stroke="#fff1a6" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <path d="M25 79h70l6 10H19Z" fill="#173c61" stroke="#123654"/>
+      <rect x="13" y="88" width="94" height="11" rx="5.5" fill="#ffe28a"/>
+    </g>
+    <g fill="#c91e40" stroke="#871631" stroke-width="3" stroke-linejoin="round">
+      <path d="M60 25 37 50l12-3 4 9 7-24 9 21 4-9 11 2Z"/>
+      <path d="M60 25Q24-5 31 25q-5 21 29 4 34 17 29-4 7-30-29 0Z"/>
+      <circle cx="60" cy="27" r="7" fill="#ed4253"/>
+    </g>
+    <path d="M9 44q2 8 8 14M20 42l4 7m87-5q-2 8-8 14M100 42l-4 7" stroke="#163e68" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </symbol>
   <symbol id="archive" viewBox="0 0 120 120">
     <g stroke="#143859" stroke-width="3.5" stroke-linejoin="round">
       <path d="M23 50V16h31l9 9h34v25Z" fill="#ffd15b"/>
