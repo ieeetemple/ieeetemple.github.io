@@ -178,44 +178,18 @@ async function initSiteFooter() {
 function initChapterPalette() {
     const page = document.querySelector('.chapters-page');
     const cards = document.querySelectorAll('[data-chapter-card]');
-    const clickCursor = document.querySelector('.chapter-click-cursor');
     if (!page || cards.length === 0) return;
 
-    const supportsCustomCursor = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-
-    const setPalette = function(card) {
-        page.dataset.chapterPalette = card.dataset.palette || 'ieee';
-    };
-
     cards.forEach(function(card) {
-        card.addEventListener('pointerenter', function(event) {
-            setPalette(card);
-            if (supportsCustomCursor && clickCursor) {
-                clickCursor.style.left = event.clientX + 'px';
-                clickCursor.style.top = event.clientY + 'px';
-                clickCursor.classList.add('is-visible');
-            }
-        });
-        card.addEventListener('pointermove', function(event) {
-            if (!supportsCustomCursor || !clickCursor) return;
-            clickCursor.style.left = event.clientX + 'px';
-            clickCursor.style.top = event.clientY + 'px';
-        });
-        card.addEventListener('pointerleave', function() {
-            clickCursor?.classList.remove('is-visible');
-        });
-        card.addEventListener('focus', function() {
-            setPalette(card);
-        });
+        const preview = () => {
+            page.dataset.chapterPalette = card.dataset.palette || 'ieee';
+        };
+        card.addEventListener('pointerenter', preview);
+        card.addEventListener('focus', preview);
     });
 
     document.querySelector('.chapter-map')?.addEventListener('pointerleave', function() {
         page.dataset.chapterPalette = 'ieee';
-        clickCursor?.classList.remove('is-visible');
-    });
-
-    window.addEventListener('blur', function() {
-        clickCursor?.classList.remove('is-visible');
     });
 }
 
@@ -324,10 +298,10 @@ function initChapterHeader(nav, links, chapter) {
         if (!nav.contains(event.target)) setOpen(false);
     });
     switcher.addEventListener('focusout', event => {
-        if (!switcher.contains(event.relatedTarget)) switcher.open = false;
+        if (event.relatedTarget && !switcher.contains(event.relatedTarget)) switcher.open = false;
     });
     nav.addEventListener('focusout', event => {
-        if (!nav.contains(event.relatedTarget)) setOpen(false);
+        if (event.relatedTarget && !nav.contains(event.relatedTarget)) setOpen(false);
     });
 }
 
@@ -384,8 +358,10 @@ function initBoardDirectory() {
             trigger.focus();
         }
     });
+    // A tap can blur the summary before the option receives its click on iOS.
+    // The document click listener handles taps without a new focus target.
     picker.addEventListener('focusout', event => {
-        if (!picker.contains(event.relatedTarget)) picker.open = false;
+        if (event.relatedTarget && !picker.contains(event.relatedTarget)) picker.open = false;
     });
     document.addEventListener('click', event => {
         if (!picker.contains(event.target)) picker.open = false;
@@ -620,8 +596,8 @@ function initAnimations() {
         });
     }, observerOptions);
 
-    // Apply to cards, board cards, event cards
-    const animatedCards = document.querySelectorAll('.card, .board-card, .event-card, .card-dark');
+    // Semester changes should show the roster immediately, including on touch devices.
+    const animatedCards = document.querySelectorAll('.card, .event-card, .card-dark');
     
     animatedCards.forEach(function(card, index) {
         card.style.opacity = '0';
