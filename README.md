@@ -11,18 +11,29 @@
 
 ## Chapters and communities
 
-Temple IEEE is home to four student groups.
+**[Engineering in Medicine & Biology Society (EMBS)](https://ieeetemple.github.io/pages/chapters/embs/index.html)**<br>
+Members explore how engineers design medical devices, build assistive robots, and use health data to improve patient care.
 
-- **[EMBS](https://ieeetemple.github.io/pages/chapters/embs/index.html)** — Engineering in Medicine & Biology Society · [Instagram](https://www.instagram.com/templeieee_embs/) · [Linktree](https://linktr.ee/tur11434)
-- **[PES](https://ieeetemple.github.io/pages/chapters/pes/index.html)** — Power & Energy Society · [Instagram](https://www.instagram.com/temple_ieee_pes/)
-- **[WIE](https://ieeetemple.github.io/pages/chapters/wie/index.html)** — Women in Engineering · [Instagram](https://www.instagram.com/wie.temple/)
-- **[HKN](https://ieeetemple.github.io/pages/chapters/hkn/index.html)** — Iota Sigma Chapter of IEEE-Eta Kappa Nu, IEEE’s honor society · [Contact the officers](https://ieeetemple.github.io/pages/chapters/hkn/board.html)
+**[Power & Energy Society (PES)](https://ieeetemple.github.io/pages/chapters/pes/index.html)**<br>
+Members learn from power engineers about renewable energy, smart grids, and how electricity reaches our homes.
+
+**[Women in Engineering (WIE)](https://ieeetemple.github.io/pages/chapters/wie/index.html)**<br>
+WIE supports women in engineering through peer mentorship, technical workshops, and conversations with alumni.
+
+**[IEEE-Eta Kappa Nu (HKN) · Iota Sigma Chapter](https://ieeetemple.github.io/pages/chapters/hkn/index.html)**<br>
+Temple’s chapter of IEEE’s honor society recognizes scholarship, character, and service. Members tutor fellow students and organize service projects.
 
 ## Stay connected
 
-Email Temple IEEE at [ieeetemple@temple.edu](mailto:ieeetemple@temple.edu) with questions about joining, events, or getting in touch with a chapter.
+Questions about joining or attending an event? Email [ieeetemple@temple.edu](mailto:ieeetemple@temple.edu).
 
-Follow us on [Instagram](https://www.instagram.com/temple_ieee/) and [LinkedIn](https://www.linkedin.com/in/ieee-temple/), or join us on [Microsoft Teams](https://teams.microsoft.com/l/team/19%3AvORqusea_bOwEkKEFzujLuPcnHVvk54lQhN38jXgT3w1%40thread.tacv2/conversations?groupId=12c478c4-c699-4597-8313-a053c25000c5&tenantId=716e81ef-b522-4473-8e31-10bd02ccf6e5) for announcements.
+| Organization | Socials and contacts |
+| --- | --- |
+| **Temple IEEE** | [Instagram](https://www.instagram.com/temple_ieee/) · [LinkedIn](https://www.linkedin.com/in/ieee-temple/) · [Microsoft Teams](https://teams.microsoft.com/l/team/19%3AvORqusea_bOwEkKEFzujLuPcnHVvk54lQhN38jXgT3w1%40thread.tacv2/conversations?groupId=12c478c4-c699-4597-8313-a053c25000c5&tenantId=716e81ef-b522-4473-8e31-10bd02ccf6e5) |
+| **EMBS** | [Instagram](https://www.instagram.com/templeieee_embs/) · [Linktree](https://linktr.ee/tur11434) |
+| **PES** | [Instagram](https://www.instagram.com/temple_ieee_pes/) |
+| **WIE** | [Instagram](https://www.instagram.com/wie.temple/) |
+| **HKN** | [Contact the officers](https://ieeetemple.github.io/pages/chapters/hkn/board.html) |
 
 ## License
 
