@@ -14138,7 +14138,7 @@ function NT({
     }
   ) });
 }
-const CT = gt.lazy(() => import("./Lanyard-UxIPnApI.js"));
+const CT = gt.lazy(() => import("./Lanyard-QzifEV38.js"));
 class RT extends gt.Component {
   state = { failed: !1 };
   static getDerivedStateFromError() {
@@ -14238,7 +14238,7 @@ function UT() {
         position: [0, 0, 20],
         gravity: [0, -40, 0],
         frontImage: "/favicon.png",
-        backImage: m?.image ?? null,
+        event: m,
         frontCaption: "CLICK OR PULL DOWN",
         frontImageFit: "contain",
         backImageFit: "contain",

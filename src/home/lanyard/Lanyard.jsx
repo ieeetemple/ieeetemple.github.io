@@ -50,7 +50,7 @@ export default function Lanyard({
   fov = 20,
   transparent = true,
   frontImage = null,
-  backImage = null,
+  event = null,
   frontCaption = '',
   frontImageFit = 'contain',
   backImageFit = 'contain',
@@ -222,7 +222,7 @@ export default function Lanyard({
           <Band
             isMobile={isMobile}
             frontImage={frontImage}
-            backImage={backImage}
+            event={event}
             frontCaption={frontCaption}
             frontImageFit={frontImageFit}
             backImageFit={backImageFit}
@@ -294,7 +294,7 @@ function Band({
   minSpeed = 0,
   isMobile = false,
   frontImage = null,
-  backImage = null,
+  event = null,
   frontCaption = '',
   frontImageFit = 'contain',
   backImageFit = 'contain',
@@ -343,7 +343,19 @@ function Band({
   const segmentProps = { type: 'dynamic', canSleep: true, colliders: false, angularDamping: 4, linearDamping: 4 };
   const { nodes, materials } = useGLTF(cardGLB);
   const frontTex = useTexture(frontImage || BLANK_PIXEL);
-  const backTex = useTexture(backImage || BLANK_PIXEL);
+  // A missing or slow event flyer shouldn't prevent the badge from rendering.
+  const backImage = event?.image;
+  const [flyer, setFlyer] = useState(null);
+  useEffect(() => {
+    setFlyer(null);
+    if (!backImage) return;
+    const image = new Image();
+    image.crossOrigin = 'anonymous';
+    image.onload = () => setFlyer({ src: backImage, image });
+    image.src = backImage;
+    return () => { image.onload = null; };
+  }, [backImage]);
+  const flyerImage = flyer && flyer.src === backImage ? flyer.image : null;
   const cardHalfWidth = (0.8 * cardScale) / 2.25;
   const anchorX = Math.min(
     viewport.width * 0.33,
@@ -352,15 +364,15 @@ function Band({
 
   const cardMap = useMemo(() => {
     const baseMap = materials.base.map;
-    if (!frontImage && !backImage) return baseMap;
-
     const baseImg = baseMap.image;
     const canvas = document.createElement('canvas');
     canvas.width = baseImg.width;
     canvas.height = baseImg.height;
     const ctx = canvas.getContext('2d');
-    if (!ctx) return baseMap;
-    ctx.drawImage(baseImg, 0, 0, canvas.width, canvas.height);
+    if (!ctx) return null;
+    // Use only the model's texture dimensions, never its demo artwork.
+    ctx.fillStyle = '#153242';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
 
     const isolateLightArtwork = img => {
       const isolated = document.createElement('canvas');
@@ -384,12 +396,11 @@ function Band({
       return isolated;
     };
 
-    const drawFitted = (img, rect, fit, background, isolateArtwork = false, punchHole = false) => {
+    const drawFitted = (drawable, rect, fit, background) => {
       const rx = rect.x * canvas.width;
       const ry = rect.y * canvas.height;
       const rw = rect.w * canvas.width;
       const rh = rect.h * canvas.height;
-      const drawable = isolateArtwork ? isolateLightArtwork(img) : img;
       const scale = (fit === 'contain' ? Math.min : Math.max)(rw / drawable.width, rh / drawable.height);
       const dw = drawable.width * scale;
       const dh = drawable.height * scale;
@@ -400,16 +411,14 @@ function Band({
       ctx.fillStyle = background;
       ctx.fillRect(rx, ry, rw, rh);
       ctx.drawImage(drawable, rx + (rw - dw) / 2, ry + (rh - dh) / 2, dw, dh);
-      if (punchHole) {
-        ctx.fillStyle = '#05070a';
-        ctx.beginPath();
-        ctx.ellipse(rx + rw * 0.5, ry + rh * 0.075, rw * 0.03, rh * 0.045, 0, 0, Math.PI * 2);
-        ctx.fill();
-      }
+      ctx.fillStyle = '#05070a';
+      ctx.beginPath();
+      ctx.ellipse(rx + rw * 0.5, ry + rh * 0.075, rw * 0.03, rh * 0.045, 0, 0, Math.PI * 2);
+      ctx.fill();
       ctx.restore();
     };
 
-    const drawCaption = (text, rect) => {
+    const drawCaption = (text, rect, size = 0.038, y = 0.79) => {
       if (!text) return;
       const rx = rect.x * canvas.width;
       const ry = rect.y * canvas.height;
@@ -417,26 +426,27 @@ function Band({
       const rh = rect.h * canvas.height;
       ctx.save();
       ctx.fillStyle = '#f7fafc';
-      ctx.font = `600 ${Math.round(rw * 0.038)}px Chillax, Arial, sans-serif`;
+      ctx.font = `600 ${Math.round(rw * size)}px Chillax, Arial, sans-serif`;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText(text.toUpperCase(), rx + rw * 0.5, ry + rh * 0.79, rw * 0.84);
+      ctx.fillText(text.toUpperCase(), rx + rw * 0.5, ry + rh * y, rw * 0.84);
       ctx.restore();
     };
 
-    if (frontImage && frontTex.image) {
-      drawFitted(
-        frontTex.image,
-        FRONT_UV_RECT,
-        frontImageFit,
-        frontImageArtwork ? '#153242' : '#f7fafc',
-        frontImageArtwork,
-        true
-      );
+    const artwork = frontImageArtwork ? isolateLightArtwork(frontTex.image) : frontTex.image;
+    if (frontImage) {
+      drawFitted(artwork, FRONT_UV_RECT, frontImageFit, frontImageArtwork ? '#153242' : '#f7fafc');
       drawCaption(frontCaption, FRONT_UV_RECT);
     }
-    if (backImage && backTex.image) {
-      drawFitted(backTex.image, BACK_UV_RECT, backImageFit, '#f7fafc', false, true);
+    if (flyerImage) {
+      drawFitted(flyerImage, BACK_UV_RECT, backImageFit, '#f7fafc');
+    } else {
+      drawCaption(event?.title || 'Upcoming events', BACK_UV_RECT, 0.086, 0.46);
+      const date = event?.dateLabel || event?.date || (event && new Date(event.startAt).toLocaleDateString('en-US', {
+        month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York'
+      }));
+      drawCaption(date || 'Check back soon', BACK_UV_RECT, 0.058, 0.55);
+      drawCaption(event?.time, BACK_UV_RECT, 0.05, 0.62);
     }
 
     const composite = new THREE.CanvasTexture(canvas);
@@ -445,7 +455,9 @@ function Band({
     composite.anisotropy = 16;
     composite.needsUpdate = true;
     return composite;
-  }, [backImage, backImageFit, backTex, frontCaption, frontImage, frontImageArtwork, frontImageFit, frontTex, materials.base.map]);
+  }, [event, flyerImage, backImageFit, frontCaption, frontImage, frontImageArtwork, frontImageFit, frontTex, materials.base.map]);
+
+  useEffect(() => () => cardMap?.dispose(), [cardMap]);
 
   const [curve] = useState(
     () => new THREE.CatmullRomCurve3([new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()])

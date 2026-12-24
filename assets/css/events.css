@@ -1,0 +1,438 @@
+/* The event guide shares the branch navigation, archive cards and footer. */
+body.site-theme.events-page {
+    --sky: #a5e2ff;
+    --sun: #ffcf63;
+    --muted: #c7dce7;
+    --line: #ffffff35;
+    background: var(--temple-navy);
+    color: var(--cream);
+}
+
+.event-guide {
+    width: min(88%, 1152px);
+    margin: auto;
+    padding-bottom: 5rem;
+}
+
+.event-guide::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 46rem;
+    pointer-events: none;
+    background:
+        linear-gradient(#c3edff0a 1px, transparent 1px) center top / 48px 48px,
+        linear-gradient(90deg, #c3edff0a 1px, transparent 1px) center top / 48px 48px,
+        radial-gradient(ellipse at 72% 34%, #4885a455, transparent 65%);
+    mask-image: linear-gradient(black 55%, transparent);
+}
+
+.event-guide section {
+    scroll-margin-top: 6rem;
+}
+
+.event-guide section + section {
+    margin-top: clamp(3rem, 6vw, 5rem);
+}
+
+.events-intro {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 5%;
+    padding: clamp(8rem, 11vw, 10rem) 0 clamp(4rem, 7vw, 6rem);
+}
+
+.events-kicker {
+    font: 700 0.83rem/1.4 'Space Mono', monospace;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.events-kicker {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    color: var(--sky);
+}
+
+.events-kicker svg, .event-link svg, .photo-rays, .event-facts svg, .event-types svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 2;
+}
+
+.events-kicker svg {
+    color: var(--sun);
+    width: 3rem;
+}
+
+.events-copy h1 {
+    margin: 1.25rem 0;
+    font-size: min(6.9vw, 5.65rem);
+    font-weight: 500;
+    line-height: 1.02;
+    letter-spacing: -0.055em;
+}
+
+.events-copy h1 span {
+    color: var(--sky);
+}
+
+.events-copy p {
+    max-width: 39ch;
+    color: var(--muted);
+    font-size: clamp(1.05rem, 1.45vw, 1.24rem);
+    line-height: 1.55;
+}
+
+.event-jumps, .event-heading, .event-link, .photo-controls, .event-print figcaption {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.event-jumps {
+    flex-wrap: wrap;
+    margin-top: 1.9rem;
+}
+
+.event-link {
+    width: fit-content;
+    justify-content: center;
+    padding: 0.82rem 1.4rem;
+    border-radius: 3rem;
+    border: 1px solid #ffffff80;
+    color: var(--cream);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    transition: background 160ms, color 160ms;
+}
+
+.event-link svg { width: 1.2em; }
+.event-link span { font: 1.3em/1 Arial, sans-serif; }
+.event-link--filled, .event-link:hover {
+    background: var(--cream);
+    color: var(--temple-navy);
+}
+.event-link--filled:hover { background: var(--sky); }
+
+/* A stack of snapshots with manual controls, no autoplay. */
+.event-photos {
+    position: relative;
+    width: 88%;
+    max-width: 430px;
+    justify-self: center;
+    transform: rotate(3deg);
+}
+
+.event-photos::before, .event-photos::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 10px;
+    box-shadow: 0 14px 34px #071e3045;
+    background: #82bfd7;
+    transform: rotate(-10deg);
+}
+
+.event-photos::after {
+    background: #d2ebf3;
+    transform: rotate(-5deg);
+}
+
+.photo-rays {
+    color: var(--sun);
+    position: absolute;
+    width: 14%;
+    right: -13%;
+    top: -13%;
+    stroke-width: 5;
+}
+
+.event-print {
+    position: relative;
+    z-index: 1;
+    color: var(--temple-navy);
+    background: var(--cream);
+    border-radius: 10px;
+    padding: 3.3% 3.3% 0;
+    box-shadow: 0 15px 40px #061e343d;
+}
+
+.event-print::before {
+    content: "";
+    position: absolute;
+    width: 33%;
+    height: 10%;
+    top: -4%;
+    left: 33%;
+    transform: rotate(-8deg);
+    background: repeating-linear-gradient(95deg, #ffe5a73b 0 2px, transparent 2px 5px), #ffda84de;
+    clip-path: polygon(0 0, 100% 0, 98% 35%, 100% 61%, 98% 100%, 0 100%, 2% 75%, 0 41%, 2% 20%);
+}
+
+.event-print img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.42;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.event-print figcaption {
+    justify-content: space-between;
+    padding: 0.75rem 0.25rem;
+    font-size: clamp(1rem, 1.35vw, 1.15rem);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.photo-controls[hidden] { display: none; }
+.photo-controls { gap: 0.45rem; }
+.event-print button {
+    width: 2.65rem;
+    height: 2.65rem;
+    border-radius: 50%;
+    border: 1px solid #17394b42;
+    background: transparent;
+    color: inherit;
+    font: 1.4rem/1 Arial, sans-serif;
+    cursor: pointer;
+}
+
+.event-print button:hover {
+    background: var(--temple-navy);
+    color: white;
+}
+
+.event-heading {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.event-heading h2 {
+    font-size: clamp(2rem, 3.4vw, 2.9rem);
+    font-weight: 500;
+    letter-spacing: -0.04em;
+    line-height: 1.15;
+}
+
+.event-heading a, .notice-links a {
+    font-weight: 600;
+    padding: 0.45rem 0;
+}
+
+.event-heading a { color: var(--sky); }
+.event-heading a span, .notice-links span { margin-left: 0.35rem; }
+.event-heading a:hover, .notice-links a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Empty schedule and notification links */
+.schedule { display: grid; gap: 1rem; }
+.schedule-notice {
+    --stub: clamp(8.5rem, 15vw, 11rem);
+    color: var(--temple-navy);
+    background: var(--cream);
+    border-radius: 1.4rem;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: var(--stub) minmax(0, 1fr) auto;
+    gap: clamp(1rem, 3vw, 2.6rem);
+    align-items: center;
+    padding-right: clamp(1rem, 3vw, 2.6rem);
+}
+.ticket-stub {
+    align-self: stretch;
+    position: relative;
+    display: grid;
+    place-items: center;
+    align-content: center;
+    padding: 1.5rem;
+    background: #d8eff9;
+    border-right: 2px dashed #17394b42;
+}
+.ticket-stub::before, .ticket-stub::after {
+    content: "";
+    position: absolute;
+    right: -0.8rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background: var(--temple-navy);
+}
+.ticket-stub::before { top: -0.75rem; }
+.ticket-stub::after { bottom: -0.75rem; }
+.ticket-stub svg { width: min(100%, 6.8rem); }
+.notice-copy {
+    display: grid;
+    gap: 0.25rem;
+    padding: 1.5rem 0;
+    overflow-wrap: anywhere;
+}
+.notice-copy h3 {
+    font-size: clamp(1.25rem, 2vw, 1.65rem);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+.notice-copy p { color: #415f71; }
+.notice-links { display: grid; }
+.notice-links a { display: flex; justify-content: space-between; gap: 1rem; }
+.notice-links a + a { border-top: 1px solid #17394b24; }
+/* Keep each flyer and its details together, including when the image is missing. */
+.scheduled-event {
+    display: flex;
+    align-items: center;
+    gap: clamp(2rem, 6vw, 5rem);
+    padding: 1rem 3%;
+}
+.scheduled-event + .scheduled-event {
+    border-top: 1px solid var(--line);
+    padding-top: 3rem;
+    margin-top: 1rem;
+}
+.event-flyer {
+    flex: 0 0 42%;
+    min-width: 0;
+}
+.event-flyer img {
+    display: block;
+    max-height: 36rem;
+    max-width: 100%;
+    margin: auto;
+    border-radius: 0.9rem;
+}
+.event-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.event-info h3 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.06;
+    letter-spacing: -0.04em;
+    font-weight: 600;
+}
+.event-info p {
+    max-width: 55ch;
+    color: var(--muted);
+    font-size: 1.09rem;
+    margin-top: 1.25rem;
+}
+.event-info p:empty { display: none; }
+.event-facts {
+    margin-top: 1.6rem;
+    display: grid;
+    gap: 0.65rem;
+    font-size: 1.08rem;
+    font-weight: 500;
+}
+.event-facts li {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+.event-facts svg { width: 1.25rem; flex: none; color: var(--sky); }
+.event-info .event-note {
+    border-top: 1px solid var(--line);
+    padding-top: 1.25rem;
+    color: var(--cream);
+    font-weight: 500;
+}
+.calendar-save { margin-top: 1.6rem; }
+
+.event-types {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(1.2rem, 3vw, 3rem);
+}
+.event-types article {
+    border-top: 1px solid var(--line);
+    padding-top: 1.5rem;
+}
+.event-types svg { width: 2.7rem; color: var(--sky); stroke-width: 2.5; }
+.event-types .accent { stroke: var(--sun); }
+.event-types h3 {
+    margin: 0.65rem 0;
+    font-size: clamp(1.2rem, 1.7vw, 1.45rem);
+    line-height: 1.25;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+.event-types p { color: var(--muted); }
+
+.event-guide .calendar-embed {
+    width: 100%;
+    background: white;
+    padding: 0.75rem;
+    border-radius: 1.25rem;
+    overflow: hidden;
+}
+.event-guide .calendar-embed iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+    background: white;
+}
+.event-guide .past-events-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+.event-guide .past-event-stats { flex-direction: column; gap: 0.4rem; }
+.event-guide .past-event-image--poster { background: #d8eff9; }
+.event-guide .past-event-image { flex-shrink: 0; }
+.event-guide .past-event-content h3 { line-height: 1.2; }
+
+@media (max-width: 900px) {
+    .event-guide { width: 92%; }
+    .event-jumps { gap: 0.5rem; }
+    .event-link { padding: 0.78rem 1rem; }
+    .event-print figcaption { font-size: 0.94rem; }
+    .event-guide .past-events-grid { gap: 0.8rem; }
+    .event-guide .past-event-content { padding: 1.1rem; }
+    .event-guide .past-event-date-badge, .event-guide .past-event-type-badge {
+        padding: 0.35rem 0.5rem;
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 760px) {
+    .event-guide { width: min(90%, 32rem); padding-bottom: 3rem; }
+    .events-intro { grid-template-columns: 1fr; gap: 3.8rem; padding: 7rem 0 3.5rem; }
+    .events-copy { text-align: center; }
+    .events-kicker, .event-jumps { justify-content: center; }
+    .events-copy h1 { font-size: min(14vw, 4.6rem); margin: 1rem 0; }
+    .events-copy p { margin-inline: auto; font-size: 1rem; }
+    .event-jumps { margin-top: 1.25rem; }
+    .event-link { font-size: 0.93rem; padding: 0.78rem 0.9rem; gap: 0.45rem; }
+    .event-photos { width: 84%; }
+    .event-print figcaption { padding: 0.5rem 0.1rem; }
+    .event-heading { margin-bottom: 1rem; gap: 0.2rem; }
+    .event-heading a { font-size: 0.95rem; }
+    .event-guide .past-events-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+    .event-guide .calendar-embed { padding: 0.35rem; }
+    .event-guide .calendar-embed iframe { height: 520px; }
+    .schedule-notice { --stub: 4.8rem; }
+    .ticket-stub { padding: 0.65rem; }
+    .scheduled-event { flex-direction: column; padding: 0; gap: 1.6rem; }
+    .event-flyer { flex: auto; max-width: min(80%, 18rem); }
+    .event-info { width: 100%; }
+    .event-info p, .event-facts { font-size: 1rem; margin-top: 1rem; }
+    .event-types { grid-template-columns: 1fr; }
+    .event-types article { padding-top: 1rem; }
+    .event-types svg { float: left; width: 2rem; margin-right: 0.8rem; }
+    .event-types h3 { margin: 0.25rem 0 1rem; }
+    .schedule-notice { grid-template-columns: var(--stub) minmax(0,1fr); row-gap: 0; }
+    .schedule-notice .ticket-stub { grid-row: span 2; }
+    .notice-copy { padding: 1.2rem 0 0.65rem; }
+    .notice-copy p { font-size: 0.95rem; line-height: 1.45; }
+    .notice-links { padding-bottom: 0.6rem; font-size: 0.95rem; }
+}

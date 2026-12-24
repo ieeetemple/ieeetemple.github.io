@@ -147,7 +147,7 @@ export default function HomeInteractive() {
                   position={[0, 0, 20]}
                   gravity={[0, -40, 0]}
                   frontImage="/favicon.png"
-                  backImage={homeCardEvent?.image ?? null}
+                  event={homeCardEvent}
                   frontCaption="CLICK OR PULL DOWN"
                   frontImageFit="contain"
                   backImageFit="contain"
