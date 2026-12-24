@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- The page supplies the chapter color through currentColor. -->
+  <symbol id="lectern" viewBox="0 0 120 120">
+    <g stroke="#19334b" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M46 53V33q0-13 14-13h9" fill="none"/>
+      <rect x="58" y="13" width="25" height="14" rx="7" fill="currentColor"/>
+      <path d="M74 14v12" stroke="#f3f8fb" stroke-width="2"/>
+      <path d="M93 21h12m-15-9 7-7m-7 25 7 7" stroke="#e69a19" stroke-width="4"/>
+      <path d="M30 53h60l-7 51H37Z" fill="currentColor"/>
+      <path d="M32 56h56l-1 8H33Z" fill="#142940" stroke="none" opacity=".35"/>
+      <path d="M24 43h72l5 9v6H19v-6Z" fill="#fff5d2"/>
+      <path d="M20 51h80" stroke="#c79038" stroke-width="2"/>
+      <path d="M34 101h52l7 9H27Z" fill="#ffc842"/>
+      <path d="m60 65 4.4 8.7 9.6 1.4-7 6.8 1.7 9.6-8.7-4.6-8.7 4.6 1.7-9.6-7-6.8 9.6-1.4Z" fill="#ffd055" stroke="#fff6d9" stroke-width="2"/>
+    </g>
+    <path d="M21 14q1 11 10 12-9 1-10 12-1-11-10-12 9-1 10-12Z" fill="currentColor"/>
+    <circle cx="14" cy="79" r="3.5" fill="#edaf33"/>
+  </symbol>
+
+  <symbol id="medal" viewBox="0 0 120 120">
+    <g fill="currentColor" stroke="#19334b" stroke-linejoin="round" stroke-width="3">
+      <path d="M43 57 23 108l17-5 8 12 17-49Z"/>
+      <path d="m77 57 20 51-17-5-8 12-17-49Z"/>
+      <path d="m46 78-9 22m37-22 9 22" stroke="#fff" opacity=".72"/>
+    </g>
+    <circle cx="60" cy="46" r="35" fill="#f0a923" stroke="#8c5619" stroke-width="3"/>
+    <circle cx="60" cy="44" r="31" fill="#ffce4e" stroke="#fff0ae" stroke-width="3"/>
+    <circle cx="60" cy="44" r="25" fill="#ffe999" stroke="#cf8c19" stroke-width="2"/>
+    <path d="m60 24 6.2 12.4L80 38.5 70 48l2.4 14L60 55.3 47.6 62 50 48l-10-9.5 13.8-2.1Z" fill="currentColor"/>
+    <path d="M12 36q1 10 9 11-8 1-9 11-1-10-9-11 8-1 9-11Zm88-26q1 11 10 12-9 1-10 12-1-11-10-12 9-1 10-12Z" fill="#eaa521"/>
+    <circle cx="106" cy="59" r="3.5" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="calendar" viewBox="0 0 120 120">
+    <g stroke="#19334b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="12" y="23" width="93" height="84" rx="11" fill="#aac5d0"/>
+      <rect x="12" y="18" width="93" height="83" rx="11" fill="#fffdf6"/>
+      <path d="M12 47V29q0-11 11-11h71q11 0 11 11v18Z" fill="currentColor"/>
+      <rect x="31" y="7" width="9" height="24" rx="4" fill="#ffd256"/>
+      <rect x="77" y="7" width="9" height="24" rx="4" fill="#ffd256"/>
+      <path d="M30 63h5m15 0h5m15 0h5M30 81h5m15 0h5" stroke="currentColor" stroke-width="7"/>
+      <circle cx="92" cy="88" r="22" fill="#ffd256"/>
+      <path d="m82 88 7 7 13-15" fill="none" stroke-width="5"/>
+    </g>
+  </symbol>
+
+  <symbol id="camera" viewBox="0 0 120 120">
+    <g stroke="#19334b" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M33 39 44 21h32l11 18Z" fill="currentColor"/>
+      <rect x="19" y="28" width="14" height="14" rx="4" fill="#ffc944"/>
+      <rect x="8" y="35" width="104" height="65" rx="12" fill="#fff7e4"/>
+      <path d="M8 51h104v33H8z" fill="currentColor"/>
+      <circle cx="60" cy="67" r="27" fill="#b2cfdd"/>
+      <circle cx="60" cy="67" r="19" fill="#29516a"/>
+      <path d="M48 67a12 12 0 0 1 12-12" stroke="#e7fcff" fill="none" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="69" cy="74" r="4" fill="#82bad7" stroke="none"/>
+    </g>
+    <path d="M96 4q1 12 13 14-12 2-13 14-1-12-13-14Q95 16 96 4Z" fill="#f3ad21"/>
+  </symbol>
+
+  <symbol id="book" viewBox="0 0 120 120">
+    <g stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M7 30q32-7 53 9 21-16 53-9v69q-31-8-53 4-22-12-53-4Z" fill="currentColor"/>
+      <path d="M13 19q25-2 47 12 22-14 47-12v70q-27-1-47 10-20-11-47-10Z" fill="#fff2cd"/>
+      <path d="M60 31v68M23 39l24 6m-24 6 24 6m-24 6 18 4m32-10 23-6M73 69l23-6" fill="none" stroke-width="3"/>
+      <path d="M76 24q6-3 14-4v28l-7-4-7 7Z" fill="#c72142" stroke-width="2"/>
+    </g>
+  </symbol>
+  <!-- Short flourishes for the About headings. -->
+  <symbol id="wie" viewBox="0 0 104 40">
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 16h20L34 5h20M3 25h29l10 10h21M40 20h30"/>
+      <circle cx="58" cy="5" r="4" fill="#c4a7e7"/>
+      <circle cx="67" cy="35" r="4" fill="#c4a7e7"/>
+    </g>
+    <path d="M85 3q2 14 16 17-14 3-16 17-2-14-16-17Q83 17 85 3Z" fill="#ffcc55" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+  <symbol id="pes" viewBox="0 0 104 40">
+    <g stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21q10-26 20 0t20 0t20 0"/>
+      <path d="M81 3 65 24h13l-5 13 24-23H83l7-11Z" fill="#ffdb63"/>
+    </g>
+  </symbol>
+  <symbol id="embs" viewBox="0 0 104 40">
+    <path d="M3 22h16l7-10 8 22 10-30 8 18h16" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M83 35C48 14 75 1 83 13c8-12 35 1 0 22Z" fill="#8dccef" stroke="currentColor" stroke-width="2.5"/>
+  </symbol>
+  <symbol id="hkn" viewBox="0 0 104 40">
+    <path fill="#b6821b" d="M40 34C23 34 11 24 9 11q12 3 11 14-1-10 4-14 5 7 0 16 0-7 8-10 2 9-4 12 8-4 12 5Zm24 0c17 0 29-10 31-23Q83 14 84 25q1-10-4-14-5 7 0 16 0-7-8-10-2 9 4 12-8-4-12 5Z"/>
+    <path d="m52 5 17 12-17 12-17-12Z" fill="#ffc72c" stroke="currentColor" stroke-width="2.5"/>
+    <path d="m52 11 9 6-9 6-9-6Z" fill="currentColor"/>
+  </symbol>
+</svg>

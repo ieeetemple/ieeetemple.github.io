@@ -177,19 +177,27 @@ async function initSiteFooter() {
    ===================================================== */
 function initChapterPalette() {
     const page = document.querySelector('.chapters-page');
-    const cards = document.querySelectorAll('[data-chapter-card]');
-    if (!page || cards.length === 0) return;
+    if (!page) return;
 
-    cards.forEach(function(card) {
-        const preview = () => {
-            page.dataset.chapterPalette = card.dataset.palette || 'ieee';
-        };
-        card.addEventListener('pointerenter', preview);
-        card.addEventListener('focus', preview);
-    });
+    let active;
+    function preview(card) {
+        active?.classList.remove('is-previewed');
+        active = card;
+        active?.classList.add('is-previewed');
+        page.dataset.chapterPalette = card?.dataset.palette || 'ieee';
+    }
 
-    document.querySelector('.chapter-map')?.addEventListener('pointerleave', function() {
-        page.dataset.chapterPalette = 'ieee';
+    page.querySelectorAll('[data-chapter-card]').forEach(card => {
+        card.addEventListener('pointerenter', event => {
+            if (event.pointerType !== 'touch') preview(card);
+        });
+        card.addEventListener('pointerleave', () => {
+            if (active === card) preview(page.querySelector('[data-chapter-card]:focus-visible'));
+        });
+        card.addEventListener('focus', () => preview(card));
+        card.addEventListener('blur', () => {
+            if (active === card) preview(page.querySelector('[data-chapter-card]:hover'));
+        });
     });
 }
 

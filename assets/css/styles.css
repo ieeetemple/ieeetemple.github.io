@@ -3717,7 +3717,6 @@ body.site-theme.chapters-page::before {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    overflow: hidden;
 }
 
 .chapter-hub__title {
@@ -3744,27 +3743,57 @@ body.site-theme.chapters-page::before {
 
 .chapter-parent,
 .chapter-card {
-    position: relative;
     border: 0;
     background: transparent;
     color: inherit;
     box-shadow: none;
     overflow: visible;
+}
+
+/* Keep the hit area still while the logo and label lift together. */
+[data-chapter-card] > span {
     transition: transform 260ms ease;
 }
 
-.chapter-parent:hover,
-.chapter-parent:focus-visible,
-.chapter-card:hover,
-.chapter-card:focus-visible {
+[data-chapter-card].is-previewed > span {
     transform: translateY(-8px);
+}
+
+/* Both illustrations are positioned relative to the shared chapter map. */
+.chapter-ornament {
+    --tilt: -12deg;
+    position: absolute;
+    top: 2.25rem;
+    left: 11%;
+    width: clamp(5rem, 9vw, 7.5rem);
+    height: auto;
+    pointer-events: none;
+    filter: drop-shadow(0 8px 6px #17394b26);
+    opacity: 0;
+    transform: translateY(12px) rotate(0deg) scale(.8);
+    transition: opacity 150ms ease, transform 320ms cubic-bezier(.2,.8,.2,1);
+}
+
+.chapter-ornament:last-child {
+    --tilt: 12deg;
+    left: auto;
+    right: 11%;
+}
+
+[data-chapter-palette="ieee"] .chapter-parent > .chapter-ornament,
+.is-previewed > .chapter-ornament {
+    opacity: 1;
+    transform: rotate(var(--tilt));
+}
+
+[data-chapter-card]:focus-visible {
     outline: none;
 }
 
-.chapter-parent:focus-visible,
-.chapter-card:focus-visible {
+.chapter-parent:focus-visible .chapter-parent__mark,
+.chapter-card:focus-visible .chapter-card__image {
     outline: 3px solid currentColor;
-    outline-offset: 10px;
+    outline-offset: 5px;
 }
 
 .chapter-parent {
@@ -3861,8 +3890,7 @@ body.site-theme.chapters-page::before {
     background: #ffffff;
 }
 
-.chapter-card:hover .chapter-card__image img,
-.chapter-card:focus-visible .chapter-card__image img {
+.chapter-card.is-previewed .chapter-card__image img {
     transform: scale(1.06);
 }
 
@@ -3897,7 +3925,35 @@ body.site-theme.chapters-page::before {
     }
 }
 
+/* Display the art without requiring a preview tap. */
+@media (max-width: 800px), (hover: none) {
+    .chapter-ornament {
+        opacity: 1;
+        transform: rotate(var(--tilt));
+    }
+}
+
+@media (min-width: 801px) and (hover: none) {
+    .chapter-card { position: relative; }
+    .chapter-card .chapter-ornament {
+        width: 2.75rem;
+        top: -.5rem;
+        left: auto;
+        right: .5rem;
+    }
+    .chapter-card .chapter-ornament:last-child { display: none; }
+}
+
 @media (max-width: 800px) {
+    .chapter-ornament {
+        position: static;
+        width: clamp(2rem, 9vw, 3.5rem);
+        flex: none;
+        margin-left: auto;
+    }
+
+    .chapter-ornament:last-child { display: none; }
+
     .chapter-hub {
         width: min(620px, calc(100% - 2rem));
         padding-top: 8rem;
@@ -3956,11 +4012,13 @@ body.site-theme.chapters-page::before {
 
 @media (prefers-reduced-motion: reduce) {
     body.site-theme.chapters-page::before,
-    .chapter-parent,
-    .chapter-card,
+    [data-chapter-card] > span,
+    .chapter-ornament,
     .chapter-card__image img {
         transition: none;
     }
+    [data-chapter-card].is-previewed > span,
+    .chapter-card.is-previewed .chapter-card__image img { transform: none; }
 }
 
 body.site-theme nav {
@@ -5088,6 +5146,67 @@ body[data-chapter-theme="hkn"] .chapter-kicker { color: var(--chapter-glow); }
     top: 50%;
     right: 9%;
     transform: translateY(-50%) rotate(12deg);
+}
+
+.chapter-flourish {
+    display: inline-block;
+    width: 2.35em;
+    margin-left: .18em;
+    vertical-align: -.08em;
+}
+
+/* Leave the center column free for titles, links, and the semester picker. */
+.section-header.illustrated-heading {
+    --art-size: clamp(4.5rem, 8vw, 7rem);
+    position: relative;
+    width: 100%;
+    max-width: 64rem;
+    margin-inline: auto;
+    padding-inline: calc(var(--art-size) + 1.5rem);
+    min-height: var(--art-size);
+}
+
+.heading-art {
+    position: absolute;
+    inset: 0 0 auto;
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+    color: var(--chapter-ink, var(--temple-navy));
+}
+
+.heading-art > * {
+    width: var(--art-size);
+    height: var(--art-size);
+    transform: rotate(-10deg);
+    filter: drop-shadow(0 6px 5px #17394b20);
+}
+
+.heading-art > :last-child { transform: rotate(10deg); }
+
+.chapter-intro .heading-art {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.chapter-intro .illustrated-heading { --art-size: clamp(5rem, 10vw, 8rem); }
+
+@media (max-width: 48rem) {
+    .section-header.illustrated-heading {
+        --art-size: clamp(3rem, 12vw, 4rem);
+        padding-inline: 0;
+    }
+
+    .illustrated-heading .heading-art {
+        position: static;
+        transform: none;
+        justify-content: center;
+        gap: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .chapter-intro .illustrated-heading { --art-size: clamp(4rem, 18vw, 5rem); }
+    .chapter-flourish { width: 1.85em; }
 }
 
 body[data-chapter-theme="hkn"] .chapter-hero .chapter-actions a {

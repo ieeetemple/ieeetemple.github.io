@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="megaphone" viewBox="0 0 120 120">
+    <g stroke="#532466" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="m23 65 9 37q2 6 10 4l8-3-10-40Z" fill="#b08ae0"/>
+      <path d="m34 77 4 16" stroke="#edddff"/>
+      <rect x="6" y="43" width="36" height="31" rx="11" fill="#ffc954"/>
+      <path d="M35 43Q58 39 82 16v85Q58 78 35 74Z" fill="#fcf5ff"/>
+      <path d="M35 66q23 2 39 13l8 22Q58 78 35 74Z" fill="#ddc8fa" stroke="none"/>
+      <path d="M35 43v31Q58 78 82 101" fill="none"/>
+      <ellipse cx="81" cy="58.5" rx="13" ry="44" fill="#9748ac"/>
+      <ellipse cx="81" cy="58.5" rx="6" ry="24" fill="#542260"/>
+      <path d="M99 44l10-8m-7 22h13m-16 15 10 8" stroke="#e59c13" stroke-width="5"/>
+      <path d="M17 52v13m9-13v13" stroke-width="2.7"/>
+    </g>
+    <path d="M32 7q2 12 12 13-10 2-12 14-2-12-12-14Q30 19 32 7Z" fill="#a762bc"/>
+  </symbol>
+  <symbol id="innovation-award" viewBox="0 0 120 120">
+    <g stroke="#522360" stroke-linejoin="round" stroke-width="3.5">
+      <path d="M34 89 44 54h32l10 35Z" fill="#a974c9"/>
+      <path d="M48 65v7l-7 7v10m19-22v22m12-24v7l7 7v10" fill="none" stroke="#f8e4ff" stroke-width="3"/>
+      <path d="M60 7 74 32l29 5-21 21 5 29-27-14-27 14 5-29-21-21 29-5Z" fill="#ffc748" transform="translate(6 -2) scale(.9)"/>
+      <path d="m60 22 9 16 17 3-13 13 3 17-16-8-16 8 3-17-13-13 17-3Z" fill="#ffe9a2" stroke="none"/>
+      <path d="M60 34q1 14 14 16-13 2-14 16-1-14-14-16 13-2 14-16Z" fill="#873d99" stroke="none"/>
+      <path d="M32 88h56l9 19H23Z" fill="#873d99"/>
+      <path d="M42 98h36" stroke="#ffe9a2" stroke-linecap="round" stroke-width="5"/>
+    </g>
+    <path d="M25 5q1 10 10 11-9 1-10 11-1-10-10-11 9-1 10-11Zm75 52q1 12 12 14-11 2-12 14-1-12-12-14 11-2 12-14Z" fill="#9452ac"/>
+  </symbol>
+</svg>

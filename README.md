@@ -1,29 +1,29 @@
 # Temple IEEE
 
-Temple IEEE is the IEEE student branch at Temple University. We create opportunities for students to collaborate, build technical skills, connect with industry, and grow as engineers.
+[Temple IEEE](https://ieeetemple.github.io/) is the IEEE Student Branch at Temple University. We’re a community of students who share an interest in engineering and technology. Together, we build projects, learn from one another, and explore careers.
 
 ## What we do
 
-- Host technical workshops, speaker events, and hands-on projects
-- Connect students with employers, alumni, and engineering professionals
-- Build community through social events and collaborative activities
-- Support leadership, mentorship, and professional development
+- **Technical workshops and projects** — Practice soldering, build circuits, and write software with other students.
+- **Professional development** — Meet alumni and employers, hear from engineers, and get feedback on your résumé.
+- **Peer mentorship** — Get advice from fellow students on choosing classes, troubleshooting projects, and preparing for internships.
+- **Social events and community service** — Get to know classmates at socials and work together on service projects.
 
 ## Chapters and communities
 
-Temple IEEE brings together several student chapters and affinity groups:
+Temple IEEE is home to four student groups.
 
-- **EMBS** — Engineering in Medicine & Biology Society
-- **PES** — Power & Energy Society
-- **WIE** — Women in Engineering
-- **HKN** — Eta Kappa Nu Iota Sigma honor society chapter
-
-Each chapter has its own focus and programming while remaining part of the Temple IEEE community.
+- **[EMBS](https://ieeetemple.github.io/pages/chapters/embs/index.html)** — Engineering in Medicine & Biology Society · [Instagram](https://www.instagram.com/templeieee_embs/) · [Linktree](https://linktr.ee/tur11434)
+- **[PES](https://ieeetemple.github.io/pages/chapters/pes/index.html)** — Power & Energy Society · [Instagram](https://www.instagram.com/temple_ieee_pes/)
+- **[WIE](https://ieeetemple.github.io/pages/chapters/wie/index.html)** — Women in Engineering · [Instagram](https://www.instagram.com/wie.temple/)
+- **[HKN](https://ieeetemple.github.io/pages/chapters/hkn/index.html)** — Iota Sigma Chapter of IEEE-Eta Kappa Nu, IEEE’s honor society · [Contact the officers](https://ieeetemple.github.io/pages/chapters/hkn/board.html)
 
 ## Stay connected
 
-Follow Temple IEEE on [LinkedIn](https://www.linkedin.com/in/ieee-temple/) and [Instagram](https://www.instagram.com/temple_ieee/), or join the Temple IEEE Microsoft Teams channel through the website.
+Email Temple IEEE at [ieeetemple@temple.edu](mailto:ieeetemple@temple.edu) with questions about joining, events, or getting in touch with a chapter.
+
+Follow us on [Instagram](https://www.instagram.com/temple_ieee/) and [LinkedIn](https://www.linkedin.com/in/ieee-temple/), or join us on [Microsoft Teams](https://teams.microsoft.com/l/team/19%3AvORqusea_bOwEkKEFzujLuPcnHVvk54lQhN38jXgT3w1%40thread.tacv2/conversations?groupId=12c478c4-c699-4597-8313-a053c25000c5&tenantId=716e81ef-b522-4473-8e31-10bd02ccf6e5) for announcements.
 
 ## License
 
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
+This project is released under the [MIT License](LICENSE).
