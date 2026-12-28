@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="robots" content="noindex">
+    <title>404 · Circuit disconnected | Temple IEEE</title>
+    <link rel="icon" href="/favicon.png">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/css/404.css">
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@400,500,600,700&display=swap">
+</head>
+<body class="site-theme missing-page">
+    <main>
+        <a class="branch-mark" href="/" aria-label="Temple IEEE home">
+            <img src="/assets/images/logos/ieee.png" width="52" height="52" alt="">
+            Temple IEEE
+        </a>
+        <svg class="circuit" viewBox="0 0 800 386" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <path id="four" fill-rule="evenodd" d="M175 51H221Q230 51 230 60V177H251Q259 177 259 185V215Q259 223 251 223H230V262Q230 270 222 270H183Q175 270 175 262V223H73Q65 223 65 215V183Q65 177 69 171L157 61Q164 51 175 51ZM175 109L122 177H175Z"/>
+                <g id="digit">
+                    <use href="#four" y="9" fill="#70abc7"/>
+                    <use href="#four" fill="#f7fafc"/>
+                    <path d="M79 194H127L142 209H155M213 120V76" stroke="#a0cde0" stroke-width="4" fill="none"/>
+                    <g stroke="#83b9d1" stroke-width="4" fill="var(--led)">
+                        <circle cx="160" cy="209" r="5"/>
+                        <circle cx="213" cy="128" r="5"/>
+                    </g>
+                </g>
+                <g id="traces" stroke="currentColor" fill="none" stroke-width="3">
+                    <path d="M-950 97H-62L-12 147H9M-950 161H-108L-54 215H31L68 252M-950 235H-60L-16 279M-950 33H-25L13 71H78"/>
+                    <circle cx="15" cy="147" r="6"/><circle cx="72" cy="256" r="6"/>
+                    <circle cx="-12" cy="283" r="6"/><circle cx="84" cy="71" r="6"/>
+                </g>
+                <g id="wing">
+                    <path d="M313 156Q273 180 293 238Q299 252 310 246Q340 224 333 177Z" fill="#67b4d8"/>
+                    <path d="M300 213q0 13 4 19m5-34q-1 11 3 19" fill="none" stroke="#a8e4ff" stroke-width="5"/>
+                </g>
+                <g id="foot" fill="#ffbf48">
+                    <rect x="342" y="260" width="19" height="23" rx="9"/>
+                    <rect x="357" y="259" width="19" height="24" rx="9"/>
+                    <rect x="372" y="260" width="17" height="21" rx="8"/>
+                </g>
+                <g id="eye">
+                    <circle cx="352" cy="133" r="45" fill="#7abbd7"/>
+                    <circle cx="352" cy="133" r="38" fill="#102c3b"/>
+                </g>
+                <g id="pupil" stroke="none">
+                    <circle cx="352" cy="133" r="28" fill="#ffce68"/>
+                    <circle cx="356" cy="133" r="18" fill="#0d2938"/>
+                    <circle cx="349" cy="124" r="7" fill="white"/>
+                    <circle cx="365" cy="137" r="3.5" fill="white"/>
+                </g>
+                <path id="spark" d="M0-14Q1-1 11 0Q1 1 0 14Q-1 1-11 0Q-1-1 0-14Z"/>
+                <path id="left-wire" d="M-1100 334H4C84 334 92 370 165 367C241 364 206 296 170 314C118 340 245 344 296 336"/>
+                <path id="right-wire" d="M504 336C613 336 624 385 727 352S865 334 1015 334H1900"/>
+                <g id="bulb">
+                    <path d="M-9 16C-9 8-18 6-18-5A18 18 0 0 1 18-5C18 6 9 8 9 16Z" fill="#ffe48f" stroke="#ffbf48" stroke-width="3"/>
+                    <path d="M-4 15V5L-8-4L0 0L8-4L4 5V15" stroke="#ba6900" stroke-width="3" fill="none"/>
+                    <path d="M-8 18H8M-6 24H6" stroke="#cdf2ff" stroke-width="4"/>
+                    <path d="M0-32V-40M-21-25L-27-31M21-25L27-31M-27-4H-35M27-4H35" stroke="#ffcf63" stroke-width="4"/>
+                </g>
+                <g id="plug">
+                    <rect x="269" y="320" width="32" height="32" rx="6" fill="currentColor"/>
+                    <path d="M279 321V351M288 321V351" stroke-width="4"/>
+                    <path d="M294 319Q294 311 302 311H350V361H302Q294 361 294 353Z" fill="currentColor"/>
+                    <path d="M304 320H338" stroke="white" opacity=".65" stroke-width="4"/>
+                    <path d="M301 352H343" stroke-width="6" opacity=".16"/>
+                    <rect x="339" y="306" width="14" height="60" rx="5" fill="currentColor"/>
+                </g>
+            </defs>
+
+            <g class="traces">
+                <use href="#traces"/>
+                <use href="#traces" transform="translate(800 0) scale(-1 1)"/>
+            </g>
+            <use href="#digit"/>
+            <use href="#digit" x="476"/>
+            <g fill="#ffcf63">
+                <use href="#spark" x="104" y="39"/>
+                <use href="#spark" x="720" y="262"/>
+                <use href="#spark" x="270" y="244"/>
+                <use href="#spark" x="560" y="63"/>
+            </g>
+
+            <!-- A sleepy circuit-board owl stands in for the zero. -->
+            <g class="owl" fill="#f7fafc" stroke="#0a2635" stroke-width="6">
+                <path d="M400 68V38" fill="none"/>
+                <circle class="lamp" cx="400" cy="25" r="13" fill="var(--led)"/>
+                <circle cx="396" cy="21" r="4" fill="#fff" stroke="none" opacity=".8"/>
+                <path d="M400 64Q370 53 347 64L305 39L309 109Q292 133 301 197C309 254 342 274 400 274S491 254 499 197Q508 133 491 109L495 39L453 64Q430 53 400 64Z" fill="#98d5ed"/>
+                <path d="M321 61L350 81H450L479 61L475 110Q493 159 479 200C461 251 339 251 321 200Q307 159 325 110Z" stroke="none"/>
+                <path d="M336 250Q341 184 400 184Q459 184 464 250Q400 285 336 250Z" fill="#d0eff8" stroke="none"/>
+                <path d="M350 221H368L380 233H420L432 221H450M400 244V262" stroke="#72b5ce" stroke-width="4" fill="none"/>
+                <circle cx="400" cy="230" r="23" fill="#17394b" stroke-width="4"/>
+                <path d="M403 213L388 233H398L395 247L412 226H402Z" fill="var(--led)" stroke="none"/>
+                <use href="#wing"/>
+                <use href="#wing" transform="translate(800 0) scale(-1 1)"/>
+                <use href="#eye"/>
+                <use href="#eye" transform="translate(800 0) scale(-1 1)"/>
+                <path class="sleep" d="M332 133Q352 153 372 133 M428 133Q448 153 468 133" fill="none" stroke="#a9dcf6" stroke-width="7"/>
+                <g class="awake">
+                    <use href="#pupil"/>
+                    <use href="#pupil" transform="translate(800 0) scale(-1 1)"/>
+                </g>
+                <path d="M384 166Q400 154 416 166L400 187Z" fill="#ffbf48" stroke-width="5"/>
+                <g stroke="#f39b87" stroke-width="7">
+                    <path d="M336 186h14m100 0h14"/>
+                </g>
+                <use href="#foot"/><use href="#foot" transform="translate(800 0) scale(-1 1)"/>
+                <path class="sleep" d="M495 7h23l-23 23h23M529-17h15l-15 15h15" stroke="#a5e2ff" fill="none" stroke-width="5"/>
+                <path class="awake" d="M367 26h-13m22-21-10-10m34 10v-17m24 17 10-10m-1 31h13" stroke="#ffcf63" fill="none" stroke-width="5"/>
+            </g>
+
+            <g class="leads" stroke="#0a2635" stroke-width="5">
+                <g class="lead left" color="#ffca5b">
+                    <use href="#left-wire" fill="none" stroke-width="19"/>
+                    <use href="#left-wire" fill="none" stroke="#96cfe7" stroke-width="9"/>
+                    <rect x="341" y="320" width="36" height="11" rx="4" fill="#e2f6ff"/>
+                    <rect x="341" y="341" width="36" height="11" rx="4" fill="#e2f6ff"/>
+                    <use href="#plug"/>
+                </g>
+                <g class="lead right" color="#9fe0ff">
+                    <use href="#right-wire" fill="none" stroke-width="19"/>
+                    <use href="#right-wire" fill="none" stroke="#96cfe7" stroke-width="9"/>
+                    <use href="#plug" transform="translate(800 0) scale(-1 1)"/>
+                </g>
+            </g>
+            <!-- Current follows the joined cables, then each resistor and bulb. -->
+            <g class="branches" fill="none" stroke="#ffcf63" stroke-width="5">
+                <path pathLength="1" d="M338 337C292 344 165 340 217 314C253 296 288 364 212 367C139 370 131 334 51 334H44V244l-8-6 16-12-16-12 16-12-8-6V124"/>
+                <path pathLength="1" d="M462 336C566 336 577 385 680 352Q724 338 756 336V244l-8-6 16-12-16-12 16-12-8-6V124"/>
+            </g>
+            <g class="bulbs">
+                <use href="#bulb" x="44" y="100"/>
+                <use href="#bulb" x="756" y="100"/>
+            </g>
+
+            <path class="gap" d="M395 315l-7-13m25 12 8-12m-25 56-7 12m25-13 8 12" stroke="#ffcf63" stroke-width="5" fill="none"/>
+        </svg>
+
+        <div class="message">
+            <h1><span class="sr-only">404. </span><span id="headline" aria-live="polite">Circuit disconnected</span></h1>
+            <p id="explanation">We couldn’t find that page. Reconnect to fly home.</p>
+        </div>
+        <a href="/" id="power">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2 4 14h7l-1 8 10-12h-7Z"/></svg>
+            <span>Reconnect</span>
+        </a>
+    </main>
+    <script>
+        const circuit = document.querySelector('.circuit');
+        const power = document.querySelector('#power');
+        const headline = document.querySelector('#headline');
+        const explanation = document.querySelector('#explanation');
+
+        function goHome() {
+            window.location.replace(power.href);
+        }
+
+        function reconnect(event) {
+            if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            if (circuit.classList.contains('connected')) {
+                goHome();
+                return;
+            }
+
+            circuit.classList.add('connected');
+            headline.textContent = 'Reconnecting…';
+            power.querySelector('span').textContent = 'Go home now';
+
+            // Light the circuit as the current reaches the bulbs, just before 1.
+            setTimeout(() => {
+                circuit.classList.add('online');
+                headline.textContent = 'Back online!';
+            }, 1700);
+
+            function countDown(seconds) {
+                if (!seconds) return goHome();
+                explanation.textContent = `Flying home to Temple IEEE in ${seconds}…`;
+                setTimeout(countDown, 1000, seconds - 1);
+            }
+            countDown(3);
+        }
+
+        power.addEventListener('click', reconnect);
+        circuit.querySelector('.leads').addEventListener('click', reconnect);
+    </script>
+</body>
+</html>
